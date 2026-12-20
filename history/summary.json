@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 139,
-    "timeDay": 138,
-    "timeWeek": 139,
-    "timeMonth": 170,
+    "timeDay": 168,
+    "timeWeek": 140,
+    "timeMonth": 169,
     "timeYear": 144,
     "dailyMinutesDown": {}
   },
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nubersia.com.ico",
     "slug": "nubersia",
     "status": "down",
-    "uptime": "53.77%",
+    "uptime": "53.74%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 176,
+      "2026-12-20": 161,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -397,8 +398,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -412,10 +412,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 485,
-    "timeDay": 329,
-    "timeWeek": 354,
-    "timeMonth": 385,
+    "time": 484,
+    "timeDay": 442,
+    "timeWeek": 367,
+    "timeMonth": 381,
     "timeYear": 439,
     "dailyMinutesDown": {
       "2026-05-24": 119
@@ -427,15 +427,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/zignaly.com.ico",
     "slug": "zignaly",
     "status": "up",
-    "uptime": "65.36%",
+    "uptime": "65.38%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.18%",
-    "time": 178,
-    "timeDay": 106,
-    "timeWeek": 204,
-    "timeMonth": 185,
+    "uptimeYear": "62.45%",
+    "time": 177,
+    "timeDay": 157,
+    "timeWeek": 203,
+    "timeMonth": 182,
     "timeYear": 181,
     "dailyMinutesDown": {
       "2026-05-06": 239,
@@ -574,8 +574,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   }
 ]
