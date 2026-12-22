@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 139,
-    "timeDay": 145,
-    "timeWeek": 140,
-    "timeMonth": 168,
+    "timeDay": 87,
+    "timeWeek": 133,
+    "timeMonth": 164,
     "timeYear": 144,
     "dailyMinutesDown": {}
   },
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nubersia.com.ico",
     "slug": "nubersia",
     "status": "down",
-    "uptime": "53.71%",
+    "uptime": "53.67%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 177,
+      "2026-12-22": 282,
+      "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -397,8 +398,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   },
   {
@@ -412,10 +412,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 484,
-    "timeDay": 238,
-    "timeWeek": 340,
-    "timeMonth": 377,
+    "time": 482,
+    "timeDay": 276,
+    "timeWeek": 335,
+    "timeMonth": 365,
     "timeYear": 438,
     "dailyMinutesDown": {
       "2026-05-24": 119
@@ -427,14 +427,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/zignaly.com.ico",
     "slug": "zignaly",
     "status": "up",
-    "uptime": "65.40%",
+    "uptime": "65.42%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "62.73%",
+    "uptimeYear": "63.02%",
     "time": 177,
-    "timeDay": 103,
-    "timeWeek": 201,
+    "timeDay": 120,
+    "timeWeek": 191,
     "timeMonth": 179,
     "timeYear": 181,
     "dailyMinutesDown": {
@@ -572,8 +572,7 @@
       "2025-12-26": 1440,
       "2025-12-25": 1440,
       "2025-12-24": 1440,
-      "2025-12-23": 1440,
-      "2025-12-22": 1440
+      "2025-12-23": 1440
     }
   }
 ]
