@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 139,
-    "timeDay": 133,
-    "timeWeek": 129,
-    "timeMonth": 165,
+    "timeDay": 94,
+    "timeWeek": 130,
+    "timeMonth": 164,
     "timeYear": 144,
     "dailyMinutesDown": {}
   },
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nubersia.com.ico",
     "slug": "nubersia",
     "status": "down",
-    "uptime": "53.61%",
+    "uptime": "53.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-24": 237,
+      "2026-12-25": 223,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -397,8 +398,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   },
   {
@@ -413,9 +413,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 481,
-    "timeDay": 280,
-    "timeWeek": 316,
-    "timeMonth": 369,
+    "timeDay": 384,
+    "timeWeek": 338,
+    "timeMonth": 371,
     "timeYear": 437,
     "dailyMinutesDown": {
       "2026-05-24": 119
@@ -427,15 +427,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/zignaly.com.ico",
     "slug": "zignaly",
     "status": "up",
-    "uptime": "65.46%",
+    "uptime": "65.47%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "63.56%",
-    "time": 178,
-    "timeDay": 150,
-    "timeWeek": 141,
-    "timeMonth": 183,
+    "uptimeYear": "63.83%",
+    "time": 177,
+    "timeDay": 115,
+    "timeWeek": 143,
+    "timeMonth": 180,
     "timeYear": 182,
     "dailyMinutesDown": {
       "2026-05-06": 239,
@@ -569,8 +569,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   }
 ]
