@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 139,
-    "timeDay": 243,
-    "timeWeek": 141,
-    "timeMonth": 160,
+    "timeDay": 138,
+    "timeWeek": 142,
+    "timeMonth": 155,
     "timeYear": 145,
     "dailyMinutesDown": {}
   },
@@ -23,7 +23,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/nubersia.com.ico",
     "slug": "nubersia",
     "status": "down",
-    "uptime": "53.41%",
+    "uptime": "53.38%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -34,7 +34,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 3,
+      "2027-01-01": 3,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -397,8 +398,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -412,10 +412,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 476,
-    "timeDay": 520,
-    "timeWeek": 394,
-    "timeMonth": 373,
+    "time": 475,
+    "timeDay": 318,
+    "timeWeek": 399,
+    "timeMonth": 370,
     "timeYear": 437,
     "dailyMinutesDown": {
       "2026-05-24": 119
@@ -427,15 +427,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/zignaly.com.ico",
     "slug": "zignaly",
     "status": "up",
-    "uptime": "65.59%",
+    "uptime": "65.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "65.43%",
+    "uptimeYear": "65.71%",
     "time": 177,
-    "timeDay": 120,
-    "timeWeek": 127,
-    "timeMonth": 170,
+    "timeDay": 162,
+    "timeWeek": 128,
+    "timeMonth": 168,
     "timeYear": 182,
     "dailyMinutesDown": {
       "2026-05-06": 239,
@@ -562,8 +562,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
